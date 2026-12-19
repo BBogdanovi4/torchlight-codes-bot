@@ -1,7 +1,19 @@
 {
   "sellers": {
     "5070920": {
-      "lots": {},
+      "lots": {
+        "59956605": {
+          "title": "✅ЯЩИК 3х3✅💲700КК-СКЛАД💲310 НАЛИЧКОЙ🔥 ЗВАНИЕ ЛЕГЕНДА 🔥ПОЧТА ВМЕСТЕ С АККАУНТОМ🔥, Arena Breakout Infinite (PC), Продажа",
+          "category": "Аккаунты Arena Breakout",
+          "price": 42162.884272,
+          "url": "https://funpay.com/lots/offer?id=59956605",
+          "prices": {
+            "rub": 42162.884272,
+            "usd": 506.382976,
+            "eur": 474.699972
+          }
+        }
+      },
       "gone": {},
       "review_count": 17,
       "board_style": "image",
